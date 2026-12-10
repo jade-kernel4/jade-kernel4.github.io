@@ -1,0 +1,943 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>毛茸茸_毛茸茸治愈生活馆_毛茸茸软萌好物</title>
+<meta name="description" content="毛茸茸治愈生活馆，专注毛茸茸软萌好物与治愈生活方式。甄选毛绒公仔、毛茸茸家居与暖心礼盒，用柔软触感陪伴每一个日常瞬间。">
+<meta name="keywords" content="毛茸茸,毛绒公仔,毛绒家居,治愈好物,软萌礼盒">
+<meta name="theme-color" content="#6b4c8a">
+<link rel="canonical" href="https://www.maorongrong-official.cn/">
+<style>
+  :root{
+    --brand:#6b4c8a;
+    --brand-deep:#4a3260;
+    --brand-soft:#a98bd1;
+    --accent:#e88b9c;
+    --accent-soft:#f7d9e0;
+    --bg:#f6f3fb;
+    --bg-alt:#efe9f7;
+    --ink:#2d2338;
+    --ink-soft:#5c5170;
+    --line:#ddd3ee;
+    --white:#fff;
+    --radius:18px;
+    --shadow:0 10px 30px rgba(74,50,96,.10);
+    --shadow-hover:0 16px 40px rgba(74,50,96,.18);
+  }
+  *{box-sizing:border-box;margin:0;padding:0;}
+  html{scroll-behavior:smooth;}
+  body{
+    font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+    background:var(--bg);
+    color:var(--ink);
+    line-height:1.8;
+    font-size:16px;
+    -webkit-font-smoothing:antialiased;
+  }
+  img{max-width:100%;height:auto;display:block;}
+  a{color:inherit;text-decoration:none;}
+  ul{list-style:none;}
+  .wrap{width:min(1180px,92vw);margin:0 auto;}
+  section{scroll-margin-top:84px;}
+
+  /* ---------- 顶部导航 ---------- */
+  header{
+    position:sticky;top:0;z-index:60;
+    background:rgba(246,243,251,.92);
+    backdrop-filter:blur(12px);
+    border-bottom:1px solid var(--line);
+  }
+  .nav-bar{
+    display:flex;align-items:center;justify-content:space-between;
+    gap:16px;padding:12px 0;
+  }
+  .logo{
+    display:flex;align-items:center;gap:10px;
+    font-size:1.32rem;font-weight:800;color:var(--brand-deep);
+    letter-spacing:.06em;
+  }
+  .logo .logo-dot{
+    width:34px;height:34px;border-radius:50%;
+    background:radial-gradient(circle at 30% 30%,#c9b1e6,var(--brand));
+    display:grid;place-items:center;color:#fff;font-size:.9rem;
+    box-shadow:inset 0 -3px 6px rgba(0,0,0,.12);
+  }
+  nav.main-nav ul{display:flex;gap:6px;align-items:center;}
+  nav.main-nav a{
+    display:block;padding:8px 14px;border-radius:999px;
+    font-size:.94rem;color:var(--ink-soft);font-weight:500;
+    transition:.25s;
+  }
+  nav.main-nav a:hover,nav.main-nav a:focus-visible{
+    background:var(--accent-soft);color:var(--brand-deep);outline:none;
+  }
+  .nav-actions{display:flex;align-items:center;gap:10px;}
+  .search-box{
+    display:flex;align-items:center;gap:6px;
+    background:#fff;border:1px solid var(--line);border-radius:999px;
+    padding:5px 6px 5px 14px;
+  }
+  .search-box input{
+    border:none;outline:none;background:transparent;
+    font-size:.9rem;width:130px;color:var(--ink);
+    font-family:inherit;
+  }
+  .search-box button{
+    border:none;cursor:pointer;background:var(--brand);color:#fff;
+    border-radius:999px;padding:6px 14px;font-size:.85rem;font-family:inherit;
+    transition:.2s;
+  }
+  .search-box button:hover{background:var(--brand-deep);}
+  .menu-toggle{
+    display:none;border:1px solid var(--line);background:#fff;
+    border-radius:12px;padding:8px 10px;cursor:pointer;
+  }
+  .menu-toggle span{display:block;width:20px;height:2px;background:var(--brand-deep);margin:4px 0;border-radius:2px;transition:.25s;}
+
+  /* ---------- Hero ---------- */
+  .hero{
+    position:relative;overflow:hidden;
+    background:
+      radial-gradient(circle at 12% 18%,rgba(232,139,156,.22),transparent 46%),
+      radial-gradient(circle at 88% 12%,rgba(169,139,209,.30),transparent 52%),
+      linear-gradient(160deg,#f2ecfa 0%,#f8f2f6 100%);
+    padding:clamp(48px,7vw,92px) 0 clamp(44px,6vw,80px);
+  }
+  .hero-grid{
+    display:grid;grid-template-columns:1.08fr .92fr;
+    gap:clamp(24px,4vw,56px);align-items:center;
+  }
+  .hero-tag{
+    display:inline-block;background:#fff;color:var(--brand-deep);
+    border:1px solid var(--line);border-radius:999px;
+    padding:5px 16px;font-size:.82rem;letter-spacing:.08em;margin-bottom:18px;
+  }
+  .hero h1{
+    font-size:clamp(1.9rem,4.2vw,3.1rem);
+    line-height:1.25;color:var(--brand-deep);
+    letter-spacing:.02em;margin-bottom:18px;font-weight:800;
+  }
+  .hero h1 em{font-style:normal;color:var(--accent);}
+  .hero p.lead{color:var(--ink-soft);font-size:clamp(.96rem,1.4vw,1.06rem);max-width:34em;margin-bottom:26px;}
+  .hero-cta{display:flex;flex-wrap:wrap;gap:14px;}
+  .btn{
+    display:inline-block;border-radius:999px;padding:12px 28px;
+    font-size:.96rem;font-weight:600;cursor:pointer;border:1px solid transparent;
+    transition:.25s;font-family:inherit;
+  }
+  .btn-primary{background:var(--brand);color:#fff;box-shadow:0 8px 20px rgba(107,76,138,.28);}
+  .btn-primary:hover,.btn-primary:focus-visible{background:var(--brand-deep);transform:translateY(-2px);outline:none;}
+  .btn-ghost{background:#fff;color:var(--brand-deep);border-color:var(--line);}
+  .btn-ghost:hover,.btn-ghost:focus-visible{border-color:var(--brand-soft);background:var(--bg-alt);outline:none;}
+  .hero-figure{
+    position:relative;border-radius:26px;overflow:hidden;
+    box-shadow:var(--shadow);
+  }
+  .hero-figure img{width:100%;aspect-ratio:4/3.4;object-fit:cover;}
+  .hero-badge{
+    position:absolute;left:16px;bottom:16px;background:rgba(255,255,255,.94);
+    border-radius:14px;padding:10px 16px;font-size:.82rem;color:var(--brand-deep);
+    box-shadow:0 6px 18px rgba(74,50,96,.14);
+  }
+  .hero-badge strong{display:block;font-size:1.05rem;}
+
+  /* ---------- 数据条 ---------- */
+  .stats{
+    background:var(--brand);color:#fff;padding:26px 0;
+  }
+  .stats-grid{
+    display:grid;grid-template-columns:repeat(4,1fr);gap:16px;text-align:center;
+  }
+  .stats-grid strong{display:block;font-size:clamp(1.3rem,2.6vw,1.8rem);letter-spacing:.02em;}
+  .stats-grid span{font-size:.84rem;opacity:.85;}
+
+  /* ---------- 通用板块 ---------- */
+  .section{padding:clamp(48px,7vw,86px) 0;}
+  .section.alt{background:var(--bg-alt);}
+  .sec-head{max-width:640px;margin-bottom:clamp(26px,4vw,44px);}
+  .sec-head .eyebrow{
+    font-size:.8rem;letter-spacing:.22em;color:var(--accent);
+    font-weight:700;text-transform:uppercase;display:block;margin-bottom:10px;
+  }
+  .sec-head h2{
+    font-size:clamp(1.4rem,2.8vw,2.1rem);color:var(--brand-deep);
+    line-height:1.35;margin-bottom:12px;
+  }
+  .sec-head p{color:var(--ink-soft);font-size:.96rem;}
+
+  /* ---------- 关键词标签筛选 ---------- */
+  .filter-bar{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:30px;}
+  .chip{
+    border:1px solid var(--line);background:#fff;color:var(--ink-soft);
+    border-radius:999px;padding:7px 18px;font-size:.86rem;cursor:pointer;
+    transition:.22s;font-family:inherit;
+  }
+  .chip:hover{border-color:var(--brand-soft);color:var(--brand-deep);}
+  .chip.active{background:var(--brand);color:#fff;border-color:var(--brand);}
+  .chip:focus-visible{outline:2px solid var(--brand-soft);outline-offset:2px;}
+
+  /* ---------- 好物网格 ---------- */
+  .card-grid{
+    display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));
+    gap:24px;
+  }
+  .card{
+    background:#fff;border-radius:var(--radius);overflow:hidden;
+    border:1px solid var(--line);box-shadow:0 4px 14px rgba(74,50,96,.06);
+    display:flex;flex-direction:column;
+    transition:transform .28s,box-shadow .28s;
+  }
+  .card:hover,.card:focus-within{transform:translateY(-6px);box-shadow:var(--shadow-hover);}
+  .card-img{position:relative;overflow:hidden;}
+  .card-img img{width:100%;aspect-ratio:16/11;object-fit:cover;transition:transform .5s;}
+  .card:hover .card-img img{transform:scale(1.05);}
+  .card-tag{
+    position:absolute;top:12px;left:12px;background:rgba(255,255,255,.94);
+    color:var(--brand-deep);font-size:.75rem;border-radius:999px;
+    padding:3px 12px;font-weight:600;
+  }
+  .card-body{padding:18px 20px 20px;display:flex;flex-direction:column;flex:1;}
+  .card-body h3{font-size:1.06rem;color:var(--brand-deep);margin-bottom:8px;}
+  .card-body p{font-size:.88rem;color:var(--ink-soft);flex:1;margin-bottom:14px;}
+  .card-foot{display:flex;align-items:center;justify-content:space-between;gap:10px;}
+  .price{color:var(--accent);font-weight:700;font-size:.95rem;}
+  .fav-btn{
+    border:1px solid var(--line);background:#fff;color:var(--ink-soft);
+    border-radius:999px;padding:5px 14px;font-size:.8rem;cursor:pointer;
+    transition:.22s;font-family:inherit;
+  }
+  .fav-btn:hover{border-color:var(--accent);color:var(--accent);}
+  .fav-btn.on{background:var(--accent-soft);border-color:var(--accent);color:#b3425a;font-weight:600;}
+  .fav-btn:focus-visible{outline:2px solid var(--accent);outline-offset:2px;}
+
+  /* ---------- 关于 / 双栏 ---------- */
+  .about-grid{
+    display:grid;grid-template-columns:1fr 1.1fr;
+    gap:clamp(26px,4.5vw,58px);align-items:center;
+  }
+  .about-figure{border-radius:22px;overflow:hidden;box-shadow:var(--shadow);}
+  .about-figure img{width:100%;aspect-ratio:5/4;object-fit:cover;}
+  .about-text h2{font-size:clamp(1.4rem,2.8vw,2rem);color:var(--brand-deep);margin-bottom:16px;line-height:1.35;}
+  .about-text p{color:var(--ink-soft);font-size:.96rem;margin-bottom:14px;}
+  .about-list{display:grid;gap:12px;margin-top:20px;}
+  .about-list li{
+    display:flex;gap:12px;align-items:flex-start;font-size:.93rem;color:var(--ink-soft);
+  }
+  .about-list .dot{
+    flex:none;width:24px;height:24px;border-radius:50%;
+    background:var(--accent-soft);color:var(--brand-deep);
+    display:grid;place-items:center;font-size:.75rem;font-weight:700;margin-top:2px;
+  }
+
+  /* ---------- 资讯列表 ---------- */
+  .news-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:24px;}
+  .news-item{
+    background:#fff;border-radius:var(--radius);padding:24px;
+    border:1px solid var(--line);display:flex;flex-direction:column;
+    transition:.28s;
+  }
+  .news-item:hover{box-shadow:var(--shadow-hover);transform:translateY(-4px);}
+  .news-meta{display:flex;justify-content:space-between;font-size:.78rem;color:var(--accent);margin-bottom:10px;font-weight:600;}
+  .news-item h3{font-size:1.04rem;color:var(--brand-deep);margin-bottom:10px;line-height:1.5;}
+  .news-item p{font-size:.88rem;color:var(--ink-soft);flex:1;}
+  .like-row{display:flex;align-items:center;gap:14px;margin-top:16px;font-size:.82rem;color:var(--ink-soft);}
+  .like-btn{
+    border:1px solid var(--line);background:#fff;border-radius:999px;
+    padding:5px 14px;cursor:pointer;font-size:.82rem;color:var(--ink-soft);
+    transition:.22s;font-family:inherit;
+  }
+  .like-btn:hover{border-color:var(--accent);color:var(--accent);}
+  .like-btn.on{background:var(--accent-soft);border-color:var(--accent);color:#b3425a;font-weight:600;}
+  .like-btn:focus-visible{outline:2px solid var(--accent);outline-offset:2px;}
+
+  /* ---------- FAQ ---------- */
+  .faq-list{display:grid;gap:14px;max-width:860px;}
+  .faq-item{
+    background:#fff;border:1px solid var(--line);border-radius:14px;overflow:hidden;
+  }
+  .faq-q{
+    width:100%;display:flex;justify-content:space-between;align-items:center;gap:16px;
+    background:none;border:none;cursor:pointer;text-align:left;
+    padding:18px 22px;font-size:1rem;font-weight:600;color:var(--brand-deep);
+    font-family:inherit;
+  }
+  .faq-q:hover{background:var(--bg-alt);}
+  .faq-q:focus-visible{outline:2px solid var(--brand-soft);outline-offset:-2px;}
+  .faq-q .arrow{transition:.3s;color:var(--accent);font-size:1.1rem;}
+  .faq-q[aria-expanded="true"] .arrow{transform:rotate(180deg);}
+  .faq-a{
+    max-height:0;overflow:hidden;transition:max-height .35s ease;
+  }
+  .faq-a p{padding:0 22px 20px;font-size:.92rem;color:var(--ink-soft);}
+
+  /* ---------- CTA ---------- */
+  .cta{
+    background:linear-gradient(135deg,var(--brand-deep),var(--brand) 60%,#8a68ad);
+    color:#fff;text-align:center;padding:clamp(48px,7vw,80px) 0;
+  }
+  .cta h2{font-size:clamp(1.4rem,3vw,2.1rem);margin-bottom:14px;}
+  .cta p{color:#e6dcf4;max-width:38em;margin:0 auto 26px;font-size:.96rem;}
+  .cta .btn-primary{background:#fff;color:var(--brand-deep);}
+  .cta .btn-primary:hover{background:var(--accent-soft);}
+
+  /* ---------- 页脚 ---------- */
+  footer{background:#241a30;color:#b9adcb;padding:52px 0 26px;font-size:.88rem;}
+  .foot-grid{
+    display:grid;grid-template-columns:1.4fr 1fr 1fr 1.2fr;gap:32px;
+    padding-bottom:30px;border-bottom:1px solid rgba(255,255,255,.1);
+  }
+  footer h4{color:#fff;font-size:.96rem;margin-bottom:14px;}
+  footer p{line-height:1.9;}
+  footer li{margin-bottom:8px;}
+  footer a{color:#b9adcb;transition:.2s;}
+  footer a:hover{color:#fff;}
+  .foot-bottom{
+    display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px;
+    padding-top:20px;font-size:.8rem;color:#8f83a5;
+  }
+  .copy-toast{
+    position:fixed;left:50%;bottom:36px;transform:translate(-50%,20px);
+    background:var(--brand-deep);color:#fff;padding:10px 24px;border-radius:999px;
+    font-size:.86rem;opacity:0;pointer-events:none;transition:.3s;z-index:99;
+    box-shadow:0 10px 26px rgba(0,0,0,.24);
+  }
+  .copy-toast.show{opacity:1;transform:translate(-50%,0);}
+  .to-top{
+    position:fixed;right:20px;bottom:24px;width:46px;height:46px;border-radius:50%;
+    background:var(--brand);color:#fff;border:none;cursor:pointer;font-size:1.1rem;
+    display:grid;place-items:center;box-shadow:var(--shadow);opacity:0;
+    pointer-events:none;transition:.3s;z-index:80;
+  }
+  .to-top.show{opacity:1;pointer-events:auto;}
+  .to-top:hover{background:var(--brand-deep);}
+
+  /* ---------- 响应式 ---------- */
+  @media (max-width:1024px){
+    .hero-grid{grid-template-columns:1fr;gap:32px;}
+    .hero-figure{order:-1;max-width:560px;}
+    .about-grid{grid-template-columns:1fr;gap:30px;}
+    .foot-grid{grid-template-columns:1fr 1fr;}
+    .stats-grid{grid-template-columns:repeat(2,1fr);gap:22px;}
+  }
+  @media (max-width:768px){
+    .menu-toggle{display:block;}
+    .nav-actions .search-box{display:none;}
+    nav.main-nav{
+      position:absolute;left:0;right:0;top:100%;
+      background:var(--bg);border-bottom:1px solid var(--line);
+      max-height:0;overflow:hidden;transition:max-height .32s ease;
+    }
+    nav.main-nav.open{max-height:420px;}
+    nav.main-nav ul{flex-direction:column;gap:0;padding:10px 5vw 18px;}
+    nav.main-nav a{padding:12px 16px;border-radius:12px;}
+    .hero{padding-top:40px;}
+    .section{padding:46px 0;}
+    .foot-grid{grid-template-columns:1fr;gap:26px;}
+    .foot-bottom{flex-direction:column;}
+  }
+  @media (max-width:480px){
+    .card-grid{grid-template-columns:1fr;}
+    .news-grid{grid-template-columns:1fr;}
+    .hero-cta .btn{width:100%;text-align:center;}
+    .stats-grid{grid-template-columns:1fr 1fr;gap:18px;}
+  }
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header>
+  <div class="wrap nav-bar">
+    <a href="#top" class="logo" aria-label="毛茸茸官方网站首页">
+      <span class="logo-dot" aria-hidden="true">✦</span>
+      毛茸茸
+    </a>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#goods">毛茸茸好物</a></li>
+        <li><a href="#story">品牌故事</a></li>
+        <li><a href="#news">柔软资讯</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#contact">联系我们</a></li>
+      </ul>
+    </nav>
+    <div class="nav-actions">
+      <div class="search-box">
+        <input type="search" id="searchInput" placeholder="搜索毛茸茸好物" aria-label="搜索毛茸茸好物">
+        <button type="button" id="searchBtn">搜索</button>
+      </div>
+      <button class="menu-toggle" id="menuToggle" aria-label="展开导航" aria-expanded="false" aria-controls="mainNav">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- Hero -->
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="hero-tag">毛茸茸治愈生活馆 · 柔软陪伴每一天</span>
+        <h1 id="heroTitle">把<em>毛茸茸</em>的温柔，<br>抱进生活的每个角落</h1>
+        <p class="lead">毛茸茸是一种触感，也是一种心情。我们甄选毛绒公仔、毛茸茸家居与暖心礼盒，让柔软成为日常的底色，用一份毛茸茸的陪伴，接住每一次疲惫与雀跃。</p>
+        <div class="hero-cta">
+          <a class="btn btn-primary" href="#goods">探索毛茸茸好物</a>
+          <a class="btn btn-ghost" href="#story">了解品牌故事</a>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1584100936595-c0654b55a2e2?auto=format&fit=crop&w=900&q=80" alt="一篮毛茸茸的毛绒公仔排列在木色桌面上，触感柔软治愈">
+        <figcaption class="hero-badge"><strong>柔软上新季</strong>毛茸茸好物 · 温暖到家</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- 数据条 -->
+  <section class="stats" aria-label="品牌数据概览">
+    <div class="wrap stats-grid">
+      <div><strong>126+</strong><span>毛茸茸好物款式</span></div>
+      <div><strong>48 万+</strong><span>被柔软治愈的用户</span></div>
+      <div><strong>4.9 / 5</strong><span>用户好评评分</span></div>
+      <div><strong>32 城</strong><span>毛茸茸体验门店</span></div>
+    </div>
+  </section>
+
+  <!-- 好物推荐 -->
+  <section class="section" id="goods" aria-labelledby="goodsTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">Soft Collection</span>
+        <h2 id="goodsTitle">毛茸茸好物推荐</h2>
+        <p>从贴身的毛茸茸抱枕到出街的毛绒包袋，每一件都经过触感与用料的反复挑选，让毛茸茸的温柔落在真实的生活场景里。</p>
+      </div>
+
+      <div class="filter-bar" role="group" aria-label="好物分类筛选">
+        <button class="chip active" data-filter="all" type="button">全部</button>
+        <button class="chip" data-filter="toy" type="button">毛绒公仔</button>
+        <button class="chip" data-filter="home" type="button">毛茸家居</button>
+        <button class="chip" data-filter="bag" type="button">毛绒配饰</button>
+        <button class="chip" data-filter="gift" type="button">暖心礼盒</button>
+      </div>
+
+      <div class="card-grid" id="cardGrid">
+
+        <article class="card" data-cat="toy">
+          <div class="card-img">
+            <img src="https://images.unsplash.com/photo-1615478503562-ec2d8aa0e24e?auto=format&fit=crop&w=600&q=80" alt="奶油色毛茸茸小熊公仔坐在浅色沙发上，毛绒质感细腻">
+            <span class="card-tag">毛绒公仔</span>
+          </div>
+          <div class="card-body">
+            <h3>云朵抱抱熊</h3>
+            <p>高克重短绒面料，抱着像陷进一朵云。适合放在床头与书桌，是毛茸茸爱好的入门首选。</p>
+            <div class="card-foot">
+              <span class="price">¥ 129</span>
+              <button class="fav-btn" type="button" aria-pressed="false">♡ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="home">
+          <div class="card-img">
+            <img src="https://images.unsplash.com/photo-1583845112203-29329902332e?auto=format&fit=crop&w=600&q=80" alt="毛茸茸质感的沙发抱枕与毛毯，营造温暖客厅氛围">
+            <span class="card-tag">毛茸家居</span>
+          </div>
+          <div class="card-body">
+            <h3>暖绒云朵抱枕</h3>
+            <p>双面长毛绒面料，回弹饱满。窝在沙发追剧时，毛茸茸的支撑感让放松更彻底。</p>
+            <div class="card-foot">
+              <span class="price">¥ 89</span>
+              <button class="fav-btn" type="button" aria-pressed="false">♡ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="bag">
+          <div class="card-img">
+            <img src="https://images.unsplash.com/photo-1591561954557-26941169b49e?auto=format&fit=crop&w=600&q=80" alt="毛茸茸材质的斜挎小包，柔软蓬松的视觉效果">
+            <span class="card-tag">毛绒配饰</span>
+          </div>
+          <div class="card-body">
+            <h3>蓬蓬毛绒斜挎包</h3>
+            <p>蓬松毛绒外层搭配轻量内胆，装得下手机与补妆小物，出街时自带毛茸茸的辨识度。</p>
+            <div class="card-foot">
+              <span class="price">¥ 159</span>
+              <button class="fav-btn" type="button" aria-pressed="false">♡ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="gift">
+          <div class="card-img">
+            <img src="https://images.unsplash.com/photo-1549465220-1a8b9238cd48?auto=format&fit=crop&w=600&q=80" alt="毛茸茸暖心礼盒包装，系着柔软丝带，适合作为礼物">
+            <span class="card-tag">暖心礼盒</span>
+          </div>
+          <div class="card-body">
+            <h3>柔软心意礼盒</h3>
+            <p>毛绒公仔＋香氛小物＋手写卡片组合，把毛茸茸的祝福打包寄给重要的人。</p>
+            <div class="card-foot">
+              <span class="price">¥ 219</span>
+              <button class="fav-btn" type="button" aria-pressed="false">♡ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="toy">
+          <div class="card-img">
+            <img src="https://images.unsplash.com/photo-1559454403-b8fb88521f11?auto=format&fit=crop&w=600&q=80" alt="毛茸茸兔子玩偶，长耳朵与柔软绒毛细节清晰">
+            <span class="card-tag">毛绒公仔</span>
+          </div>
+          <div class="card-body">
+            <h3>长耳绒兔小姐</h3>
+            <p>垂耳造型配可拆洗外衣，毛茸茸耳朵垂落肩头，是陪伴入睡的温柔角色。</p>
+            <div class="card-foot">
+              <span class="price">¥ 149</span>
+              <button class="fav-btn" type="button" aria-pressed="false">♡ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="home">
+          <div class="card-img">
+            <img src="https://images.unsplash.com/photo-1522708323590-d24dbb6b0267?auto=format&fit=crop&w=600&q=80" alt="毛茸茸地毯铺在客厅地板，提升居家温暖感">
+            <span class="card-tag">毛茸家居</span>
+          </div>
+          <div class="card-body">
+            <h3>绒感几何地毯</h3>
+            <p>细腻绒面与防滑底背，赤脚踩上去是毛茸茸的柔软，为空间铺一层温度。</p>
+            <div class="card-foot">
+              <span class="price">¥ 329</span>
+              <button class="fav-btn" type="button" aria-pressed="false">♡ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="gift">
+          <div class="card-img">
+            <img src="https://images.unsplash.com/photo-1513885535751-8b9238bd345a?auto=format&fit=crop&w=600&q=80" alt="毛茸茸围巾与手套组成冬季暖心礼物组合">
+            <span class="card-tag">暖心礼盒</span>
+          </div>
+          <div class="card-body">
+            <h3>冬日暖绒三件套</h3>
+            <p>毛茸茸围巾、手套与耳罩同色系搭配，把冬天的风挡在毛茸茸之外。</p>
+            <div class="card-foot">
+              <span class="price">¥ 199</span>
+              <button class="fav-btn" type="button" aria-pressed="false">♡ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="bag">
+          <div class="card-img">
+            <img src="https://images.unsplash.com/photo-1584917865442-de89df76afd3?auto=format&fit=crop&w=600&q=80" alt="毛茸茸耳罩与毛绒发饰摆放在浅色桌面">
+            <span class="card-tag">毛绒配饰</span>
+          </div>
+          <div class="card-body">
+            <h3>软绵毛绒耳罩</h3>
+            <p>轻量骨架＋双层毛绒包边，寒风中依然毛茸茸，耳畔是持续的柔软暖意。</p>
+            <div class="card-foot">
+              <span class="price">¥ 69</span>
+              <button class="fav-btn" type="button" aria-pressed="false">♡ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+      </div>
+      <p id="searchEmpty" style="display:none;margin-top:22px;color:var(--ink-soft);font-size:.92rem;">没有找到匹配的毛茸茸好物，换个关键词试试吧。</p>
+    </div>
+  </section>
+
+  <!-- 品牌故事 -->
+  <section class="section alt" id="story" aria-labelledby="storyTitle">
+    <div class="wrap about-grid">
+      <figure class="about-figure">
+        <img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=800&q=80" alt="工作室内摆放着毛茸茸面料与设计手稿，讲述毛茸茸品牌的设计过程">
+      </figure>
+      <div class="about-text">
+        <h2 id="storyTitle">毛茸茸，从一块柔软面料开始</h2>
+        <p>毛茸茸品牌诞生于一个简单的念头：如果生活里多一些柔软的触感，人们会不会更容易松一口气？我们从一块毛茸茸面料开始，研究绒毛的长度、密度与回弹，只为让每一次触碰都恰到好处。</p>
+        <p>这些年，毛茸茸从一款抱抱熊，走进了客厅、卧室与通勤路上。我们坚持用可追溯的绒面材料、耐洗的缝制工艺，让毛茸茸不只是短暂的可爱，而是经得起时间的陪伴。</p>
+        <ul class="about-list">
+          <li><span class="dot" aria-hidden="true">1</span><span>面料甄选：长绒、短绒、仿兔毛多体系并行，触感分级明确。</span></li>
+          <li><span class="dot" aria-hidden="true">2</span><span>工艺打磨：加密缝线＋防掉毛处理，毛茸茸也能安心机洗。</span></li>
+          <li><span class="dot" aria-hidden="true">3</span><span>场景设计：围绕居家、出行、送礼三大场景构建毛茸茸产品线。</span></li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- 柔软资讯 -->
+  <section class="section" id="news" aria-labelledby="newsTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">Soft Journal</span>
+        <h2 id="newsTitle">毛茸茸柔软资讯</h2>
+        <p>关于毛茸茸的新品动向、使用心得与生活观察，记录每一份柔软的来处与去处。</p>
+      </div>
+
+      <div class="news-grid">
+
+        <article class="news-item">
+          <div class="news-meta"><span>新品观察</span><time datetime="2026-11-28">2026.11.28</time></div>
+          <h3>毛茸茸冬季限定系列上线，把暖意做成触感</h3>
+          <p>本季毛茸茸限定系列以“冬夜里的一盏暖灯”为灵感，采用更高克重的长绒面料，推出抱枕、围巾与居家拖鞋组合，让毛茸茸的暖意从指尖延伸到脚下。</p>
+          <div class="like-row">
+            <button class="like-btn" type="button" aria-pressed="false">♡ 点赞 <span class="like-count">326</span></button>
+            <span>阅读 · 4 分钟</span>
+          </div>
+        </article>
+
+        <article class="news-item">
+          <div class="news-meta"><span>使用心得</span><time datetime="2026-11-15">2026.11.15</time></div>
+          <h3>毛茸茸抱枕怎么挑？从填充与绒面说起</h3>
+          <p>挑选毛茸茸抱枕时，填充密度决定支撑感，绒面长度决定触感。短绒更耐打理，长绒更蓬松；建议根据使用场景在毛茸茸的柔软与易清洁之间找到平衡。</p>
+          <div class="like-row">
+            <button class="like-btn" type="button" aria-pressed="false">♡ 点赞 <span class="like-count">218</span></button>
+            <span>阅读 · 5 分钟</span>
+          </div>
+        </article>
+
+        <article class="news-item">
+          <div class="news-meta"><span>门店动态</span><time datetime="2026-10-30">2026.10.30</time></div>
+          <h3>毛茸茸体验店落地第 32 城，可触摸的柔软清单</h3>
+          <p>新店设置毛茸茸触感体验区，顾客可以现场对比不同绒面手感，并参与毛绒公仔刺绣定制。毛茸茸希望把“先摸再买”的安心感带给更多人。</p>
+          <div class="like-row">
+            <button class="like-btn" type="button" aria-pressed="false">♡ 点赞 <span class="like-count">187</span></button>
+            <span>阅读 · 3 分钟</span>
+          </div>
+        </article>
+
+        <article class="news-item">
+          <div class="news-meta"><span>生活观察</span><time datetime="2026-10-12">2026.10.12</time></div>
+          <h3>为什么我们总想抱住毛茸茸的东西</h3>
+          <p>柔软的触感会让人自然放慢呼吸节奏，毛茸茸物品因此成为很多人办公桌与床头的心安角落。理解这种偏好，或许能帮我们为生活留出更多松弛的空间。</p>
+          <div class="like-row">
+            <button class="like-btn" type="button" aria-pressed="false">♡ 点赞 <span class="like-count">402</span></button>
+            <span>阅读 · 6 分钟</span>
+          </div>
+        </article>
+
+        <article class="news-item">
+          <div class="news-meta"><span>礼赠指南</span><time datetime="2026-09-26">2026.09.26</time></div>
+          <h3>把毛茸茸装进礼盒：一份不会出错的送礼思路</h3>
+          <p>毛茸茸礼盒的优势在于无需揣测尺码。选一只毛绒公仔作为主角，再搭配香氛或暖手小物，毛茸茸的柔软便成了一份可以拥抱的祝福。</p>
+          <div class="like-row">
+            <button class="like-btn" type="button" aria-pressed="false">♡ 点赞 <span class="like-count">153</span></button>
+            <span>阅读 · 4 分钟</span>
+          </div>
+        </article>
+
+        <article class="news-item">
+          <div class="news-meta"><span>护理课堂</span><time datetime="2026-09-08">2026.09.08</time></div>
+          <h3>毛茸茸公仔清洁指南：洗后依旧蓬松的三个步骤</h3>
+          <p>毛茸茸公仔建议使用中性洗涤剂轻柔手洗，洗后轻压去水、顺毛阴干，最后用软毛梳整理绒面。正确的护理能让毛茸茸的触感维持得更久。</p>
+          <div class="like-row">
+            <button class="like-btn" type="button" aria-pressed="false">♡ 点赞 <span class="like-count">275</span></button>
+            <span>阅读 · 5 分钟</span>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="section alt" id="faq" aria-labelledby="faqTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">FAQ</span>
+        <h2 id="faqTitle">毛茸茸常见问题</h2>
+        <p>关于毛茸茸产品的选材、清洁与售后，这里集中解答常见疑问。</p>
+      </div>
+
+      <div class="faq-list">
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">
+            毛茸茸公仔会掉毛吗？
+            <span class="arrow" aria-hidden="true">⌄</span>
+          </button>
+          <div class="faq-a">
+            <p>正常使用下掉毛量很低。毛茸茸公仔出厂前均经过防掉毛处理，初次拆封若有少量浮毛属正常现象，轻拍或用粘毛器处理即可。建议避免长时间暴晒与大力揉搓。</p>
+          </div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">
+            毛茸茸抱枕可以机洗吗？
+            <span class="arrow" aria-hidden="true">⌄</span>
+          </button>
+          <div class="faq-a">
+            <p>可以，但建议套上洗衣袋选择轻柔模式，水温不高于 30℃。洗后平铺阴干，避免高温烘干导致绒面结块。毛茸茸抱枕定期晾晒即可保持蓬松。</p>
+          </div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">
+            毛茸茸礼盒支持定制吗？
+            <span class="arrow" aria-hidden="true">⌄</span>
+          </button>
+          <div class="faq-a">
+            <p>支持。毛茸茸暖心礼盒可添加手写祝福卡片，部分毛绒公仔支持刺绣名字。定制内容需在下单备注中说明，制作周期约为 3 至 5 个工作日。</p>
+          </div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">
+            毛茸茸产品适合送给小朋友吗？
+            <span class="arrow" aria-hidden="true">⌄</span>
+          </button>
+          <div class="faq-a">
+            <p>多数毛茸茸公仔适合 3 岁以上儿童，产品页面会标注适用年龄。低龄儿童使用时建议由成人陪同，并检查是否有可拆卸小配件，避免误吞。</p>
+          </div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">
+            毛茸茸家居系列如何搭配更协调？
+            <span class="arrow" aria-hidden="true">⌄</span>
+          </button>
+          <div class="faq-a">
+            <p>建议以同色系绒面单品为主，搭配一两个亮色毛茸茸点缀。客厅可选毛茸茸抱枕与地毯呼应，卧室则以毛绒床品与公仔营造柔和的层次感。</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA / 联系 -->
+  <section class="cta" id="contact" aria-labelledby="ctaTitle">
+    <div class="wrap">
+      <h2 id="ctaTitle">让毛茸茸，成为你的日常陪伴</h2>
+      <p>订阅毛茸茸柔软刊物，第一时间获取新品信息与触感指南；也欢迎到线下毛茸茸体验店，亲手摸一摸这份柔软。</p>
+      <a class="btn btn-primary" href="#goods">查看毛茸茸好物</a>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h4>毛茸茸</h4>
+        <p>毛茸茸治愈生活馆，专注毛茸茸软萌好物与温暖生活方式。用可触摸的柔软，陪伴每一个平凡日常。</p>
+      </div>
+      <div>
+        <h4>快速导航</h4>
+        <ul>
+          <li><a href="#goods">毛茸茸好物</a></li>
+          <li><a href="#story">品牌故事</a></li>
+          <li><a href="#news">柔软资讯</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>服务支持</h4>
+        <ul>
+          <li><a href="#faq">清洁与护理</a></li>
+          <li><a href="#faq">礼盒定制</a></li>
+          <li><a href="#contact">门店体验</a></li>
+          <li><a href="#contact">商务合作</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>联系我们</h4>
+        <p>邮箱：hello@maorongrong-official.cn<br>
+        服务时间：周一至周日 9:00–21:00<br>
+        体验店：全国 32 城毛茸茸线下空间</p>
+        <p style="margin-top:12px;">
+          <button class="chip" type="button" id="copyLinkBtn">复制本站链接</button>
+        </p>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 毛茸茸治愈生活馆 · 保留所有权利</span>
+      <span>毛茸茸 · 柔软陪伴每一天</span>
+    </div>
+  </div>
+</footer>
+
+<div class="copy-toast" id="copyToast" role="status" aria-live="polite">链接已复制到剪贴板</div>
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "毛茸茸",
+  "alternateName": "毛茸茸治愈生活馆",
+  "url": "https://www.maorongrong-official.cn/",
+  "description": "毛茸茸治愈生活馆，专注毛茸茸软萌好物与治愈生活方式，甄选毛绒公仔、毛茸茸家居与暖心礼盒。",
+  "foundingDate": "2018",
+  "areaServed": "CN",
+  "contactPoint": {
+    "@type": "ContactPoint",
+    "contactType": "customer service",
+    "email": "hello@maorongrong-official.cn",
+    "availableLanguage": "zh-CN"
+  }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "毛茸茸",
+  "url": "https://www.maorongrong-official.cn/",
+  "inLanguage": "zh-CN",
+  "potentialAction": {
+    "@type": "SearchAction",
+    "target": "https://www.maorongrong-official.cn/?q={search_term_string}",
+    "query-input": "required name=search_term_string"
+  }
+}
+</script>
+
+<script>
+(function(){
+  /* 移动端导航折叠 */
+  var menuToggle = document.getElementById('menuToggle');
+  var mainNav = document.getElementById('mainNav');
+  if(menuToggle && mainNav){
+    menuToggle.addEventListener('click', function(){
+      var open = mainNav.classList.toggle('open');
+      menuToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+      menuToggle.setAttribute('aria-label', open ? '收起导航' : '展开导航');
+    });
+    mainNav.querySelectorAll('a').forEach(function(a){
+      a.addEventListener('click', function(){
+        mainNav.classList.remove('open');
+        menuToggle.setAttribute('aria-expanded','false');
+        menuToggle.setAttribute('aria-label','展开导航');
+      });
+    });
+  }
+
+  /* 好物分类标签筛选 */
+  var chips = document.querySelectorAll('.chip[data-filter]');
+  var cards = document.querySelectorAll('#cardGrid .card');
+  var emptyTip = document.getElementById('searchEmpty');
+  var currentFilter = 'all';
+  var currentQuery = '';
+
+  function applyFilter(){
+    var shown = 0;
+    cards.forEach(function(card){
+      var catOk = currentFilter === 'all' || card.dataset.cat === currentFilter;
+      var text = card.textContent.toLowerCase();
+      var queryOk = !currentQuery || text.indexOf(currentQuery) !== -1;
+      var ok = catOk && queryOk;
+      card.style.display = ok ? '' : 'none';
+      if(ok) shown++;
+    });
+    if(emptyTip) emptyTip.style.display = shown === 0 ? 'block' : 'none';
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      currentFilter = chip.dataset.filter;
+      applyFilter();
+    });
+  });
+
+  /* 搜索前端过滤 */
+  var searchInput = document.getElementById('searchInput');
+  var searchBtn = document.getElementById('searchBtn');
+  function doSearch(){
+    currentQuery = (searchInput && searchInput.value || '').trim().toLowerCase();
+    applyFilter();
+    var goods = document.getElementById('goods');
+    if(goods && currentQuery !== ''){ goods.scrollIntoView({behavior:'smooth'}); }
+  }
+  if(searchBtn) searchBtn.addEventListener('click', doSearch);
+  if(searchInput) searchInput.addEventListener('keydown', function(e){
+    if(e.key === 'Enter'){ e.preventDefault(); doSearch(); }
+  });
+
+  /* 收藏状态切换 */
+  document.querySelectorAll('.fav-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var on = btn.classList.toggle('on');
+      btn.setAttribute('aria-pressed', on ? 'true' : 'false');
+      btn.textContent = on ? '♥ 已收藏' : '♡ 收藏';
+    });
+  });
+
+  /* 点赞数字变化 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var countEl = btn.querySelector('.like-count');
+      var num = parseInt(countEl.textContent, 10) || 0;
+      var on = btn.classList.toggle('on');
+      btn.setAttribute('aria-pressed', on ? 'true' : 'false');
+      countEl.textContent = on ? num + 1 : num - 1;
+      btn.innerHTML = (on ? '♥ 已赞 ' : '♡ 点赞 ') + '<span class="like-count">' + (on ? num + 1 : num - 1) + '</span>';
+      var newBtn = btn;
+      newBtn.addEventListener('click', arguments.callee);
+    });
+  });
+
+  /* FAQ 展开折叠 */
+  document.querySelectorAll('.faq-q').forEach(function(q){
+    q.addEventListener('click', function(){
+      var expanded = q.getAttribute('aria-expanded') === 'true';
+      document.querySelectorAll('.faq-q').forEach(function(other){
+        other.setAttribute('aria-expanded','false');
+        var panel = other.nextElementSibling;
+        if(panel) panel.style.maxHeight = null;
+      });
+      if(!expanded){
+        q.setAttribute('aria-expanded','true');
+        var panel = q.nextElementSibling;
+        if(panel) panel.style.maxHeight = panel.scrollHeight + 'px';
+      }
+    });
+  });
+
+  /* 复制链接 Toast */
+  var copyBtn = document.getElementById('copyLinkBtn');
+  var toast = document.getElementById('copyToast');
+  var toastTimer = null;
+  function showToast(msg){
+    if(!toast) return;
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+  if(copyBtn){
+    copyBtn.addEventListener('click', function(){
+      var url = window.location.href;
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(url).then(function(){
+          showToast('链接已复制到剪贴板');
+        }).catch(function(){
+          showToast('复制失败，请手动复制地址栏链接');
+        });
+      } else {
+        var tmp = document.createElement('textarea');
+        tmp.value = url;
+        document.body.appendChild(tmp);
+        tmp.select();
+        try { document.execCommand('copy'); showToast('链接已复制到剪贴板'); }
+        catch(e){ showToast('复制失败，请手动复制地址栏链接'); }
+        document.body.removeChild(tmp);
+      }
+    });
+  }
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 500){ toTop.classList.add('show'); }
+    else { toTop.classList.remove('show'); }
+  }, {passive:true});
+  if(toTop){
+    toTop.addEventListener('click', function(){
+      window.scrollTo({top:0, behavior:'smooth'});
+    });
+  }
+})();
+</script>
+</body>
+          </html>
